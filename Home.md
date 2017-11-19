@@ -3,7 +3,7 @@ Welcome to the Brutal Maze wiki!
 Brutal Maze is a hash and slash game with fast-paced action and a minimalist
 art style.
 
-![Screenshot](https://raw.githubusercontent.com/McSinyx/brutalmaze/master/screenshot.png)
+![Icon](https://github.com/McSinyx/brutalmaze/blob/master/brutalmaze/icon.png)
 
 The game features a trigon trapped in an infinite maze. As our hero trying to
 escape, the maze's border turns into aggressive squares trying to stop him.

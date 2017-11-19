@@ -24,7 +24,7 @@ Replace `pip` with `pip3` if you have Python 3 instead of Python 2 and `pip` is
 installed using your Unix-like distribution package manager. `sudo` might be
 needed on Unix-like systems otherwise you must add the flag `--user` to the
 command to use [the user scheme](https://docs.python.org/2/install/index.html#alternate-installation-the-user-scheme).
-The later would require [Python scripts](https://docs.python.org/2/install/index.html#alternate-installation-the-user-scheme)
+The later would require [Python scripts directory](https://docs.python.org/2/install/index.html#alternate-installation-the-user-scheme)
 to be in your environmental variable `$PATH`.
 
 ### Install from Github
