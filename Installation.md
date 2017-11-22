@@ -1,4 +1,4 @@
-### Python and pip
+## Python and pip
 
 Brutal Maze should run on any recent Python (2 or 3) version. If you're using
 an Unix-like operating system, you're likely to have Python installed on your
@@ -12,7 +12,7 @@ manager on [pypa.io](https://pip.pypa.io/en/latest/installing/).
 Note: When you follow either of the instruction below, `pip` will automatically
 install PyGame as an dependency.
 
-### Install from PyPI
+## Install from PyPI
 
 For convenience reasons, every release of Brutal Maze is uploaded to the Python
 Package Index. You only need to open your terminal (on Windows: Command Prompt)
@@ -27,7 +27,7 @@ command to use [the user scheme](https://docs.python.org/2/install/index.html#al
 The later would require [Python scripts directory](https://docs.python.org/2/install/index.html#alternate-installation-the-user-scheme)
 to be in your environmental variable `$PATH`.
 
-### Install from Github
+## Install from Github
 
 If you want to tweak the game or contribute, clone the Github repository:
 
