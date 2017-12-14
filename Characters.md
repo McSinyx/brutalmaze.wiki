@@ -28,3 +28,7 @@ has an unique power as described below:
 | Sky Blue    | Lightning Sky     | May immobilize the hero                 |
 | Plum        | Plum Wine         | May replicate                           |
 | Scarlet Red | Vampire Eye       | Move faster and can drain the hero's HP |
+
+Due to their unitasking nature, enemies have to stop moving to perform attacks.
+This slows them down a bit, but the ones which fall off the display will get
+respawn elsewhere in the maze.
