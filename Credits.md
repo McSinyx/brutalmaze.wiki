@@ -24,5 +24,5 @@ Assets keep their original licenses.
     * brutalmaze/soundfx/shot-hero.ogg ([original](https://freesound.org/s/177911))
     * brutalmaze/soundfx/slash-enemy.ogg ([original](https://freesound.org/s/16109))
     * brutalmaze/soundfx/slash-hero.ogg ([original](https://freesound.org/s/108333))
-* License: CC Sampling Plus 1.0<sup>#4</sup>
+* License: CC Sampling Plus 1.0<sup>[#4](https://github.com/McSinyx/brutalmaze/issues/4)</sup>
     * brutalmaze/soundfx/shot-enemy.ogg ([original](https://freesound.org/s/59308))
