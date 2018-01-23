@@ -6,34 +6,42 @@ issue.
 
 ## License
 
-Brutal Maze's source code is released under GNU GPL v3. Later versions are
-permitted.
+Brutal Maze's source code and its icon are released under GNU GPL v3. Later
+versions are permitted.
 
-Assets keep their original licenses.
-
-## Background Music
-
-Sound Effects Artist - [MrPork](https://freesound.org/people/MrPork/)
-
-* License: CC0 1.0
-* brutalmaze/soundfx/music.ogg ([original](https://freesound.org/s/257449))
+Other assets keep their original licenses which are listed below.
 
 ## Sound Effects
+
+Sound Effects Artist - [Tobiasz 'unfa' Karoń](https://freesound.org/people/unfa/)
+
+* License: CC BY 3.0
+* brutalmaze/soundfx/heart.ogg ([original](https://freesound.org/s/217456))
 
 Sound Effects Artist - [HappyParakeet](https://freesound.org/people/HappyParakeet/)
 
 * License: CC0 1.0
 * brutalmaze/soundfx/lose.ogg ([original](https://freesound.org/s/398068))
 
-Sound Effects Artist - [Natalie Kirk](http://nataliekirk.com/)
+Sound Effects Artist - [jameswrowles](https://freesound.org/people/jameswrowles/)
 
 * License: CC0 1.0
-* brutalmaze/soundfx/missed.ogg ([original](https://freesound.org/s/404771))
+* brutalmaze/soundfx/missed.ogg ([original](https://freesound.org/s/380641))
 
-Sound Effects Artist - [medetix](https://freesound.org/people/medetix/)
+Sound Effects Artist - [MrPork](https://freesound.org/people/MrPork/)
 
 * License: CC0 1.0
-* brutalmaze/soundfx/shot-hero.ogg ([original](https://freesound.org/s/177911))
+* brutalmaze/soundfx/music.ogg ([original](https://freesound.org/s/257449))
+
+Sound Effects Artist - [suspensiondigital](https://freesound.org/people/suspensiondigital/)
+
+* License: CC0 1.0
+* brutalmaze/soundfx/shot-enemy.ogg ([original](https://freesound.org/s/389704))
+
+Sound Effects Artist - [gusgus26](https://freesound.org/people/gusgus26/)
+
+* License: CC0 1.0
+* brutalmaze/soundfx/shot-hero.ogg ([original](https://freesound.org/s/121188))
 
 Sound Effects Artist - [braqoon](https://freesound.org/people/braqoon/)
 
@@ -44,8 +52,3 @@ Sound Effects Artist - [Qat](https://freesound.org/people/Qat/)
 
 * License: CC0 1.0
 * brutalmaze/soundfx/slash-hero.ogg ([original](https://freesound.org/s/108333))
-
-Sound Effects Artist - [biology](https://freesound.org/people/biology/)
-
-* License: CC Sampling Plus 1.0<sup>[#4](https://github.com/McSinyx/brutalmaze/issues/4)</sup>
-* brutalmaze/soundfx/shot-enemy.ogg ([original](https://freesound.org/s/59308))
