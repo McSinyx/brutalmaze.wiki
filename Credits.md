@@ -52,3 +52,8 @@ Sound Effects Artist - [Qat](https://freesound.org/people/Qat/)
 
 * License: CC0 1.0
 * brutalmaze/soundfx/slash-hero.ogg ([original](https://freesound.org/s/108333))
+
+Sound Effects Artist - [pepingrillin](https://freesound.org/people/pepingrillin/)
+
+* License: CC0 1.0
+* brutalmaze/soundfx/spawn.ogg ([original](https://freesound.org/s/252083))
