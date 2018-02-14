@@ -80,3 +80,4 @@ here but I try to sound a bit more formal and well, less lonely) don't support
 control configuration via CLI because we think that is ugly.
 
 If `config` option is set, Brutal Maze parse it before command-line options.
+The later-read preferences will overide the previous ones.

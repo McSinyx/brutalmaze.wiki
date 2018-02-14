@@ -1,6 +1,6 @@
 Welcome to the Brutal Maze wiki!
 
-Brutal Maze is a hash and slash game with fast-paced action and a minimalist
+Brutal Maze is a hack and slash game with fast-paced action and a minimalist
 art style.
 
 ![Icon](https://github.com/McSinyx/brutalmaze/blob/master/brutalmaze/icon.png)
