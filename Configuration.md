@@ -11,6 +11,11 @@ OpenGL: no
 # FPS should not be greater than refresh rate.
 Maximum FPS: 60
 
+[Sound]
+Muted: no
+# Volume must be between 0.0 and 1.0
+Music volume: 1.0
+
 [Control]
 # Input values should be either from Mouse1 to Mouse3 or a keyboard key
 # and they are case-insensitively read.
@@ -18,7 +23,8 @@ Maximum FPS: 60
 # http://www.pygame.org/docs/ref/key.html
 # Key combinations are not supported.
 New game: F2
-Pause: p
+Toggle pause: p
+Toggle mute: m
 Move left: Left
 Move right: Right
 Move up: Up
@@ -56,7 +62,8 @@ configuration.
 ```sh
 $ brutalmaze -h
 usage: brutalmaze [-h] [-v] [--write-config [PATH]] [-c PATH] [-s X Y]
-                  [--opengl] [--no-opengl] [-f FPS]
+                  [--opengl] [--no-opengl] [-f FPS] [--mute] [--unmute]
+                  [--music-volume VOL]
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -70,6 +77,9 @@ optional arguments:
   --no-opengl           disable OpenGL
   -f FPS, --max-fps FPS
                         the desired maximum FPS
+  --mute, -m            mute all sounds
+  --unmute              unmute
+  --music-volume VOL    between 0.0 and 1.0
 ```
 
 First, Brutal Mazes read the default settings, then it try to read site and
