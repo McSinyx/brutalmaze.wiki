@@ -6,10 +6,20 @@ issue.
 
 ## License
 
-Brutal Maze's source code and its icon are released under GNU GPL v3. Later
-versions are permitted.
+Brutal Maze's source code and its icon are released under GNU Affero General
+Public License version 3 or later. This means if you run a modified program on
+a server and let other users communicate with it there, your server must also
+allow them to download the source code corresponding to the modified version
+running there.
 
-Other assets keep their original licenses which are listed below.
+[![AGPLv3](https://www.gnu.org/graphics/agplv3-155x51.png)](https://www.gnu.org/licenses/agpl.html)
+
+Other creative works keep their original licenses which are listed below.
+
+## Tango color palette
+
+Brutal Maze uses [Tango color palette](http://tango.freedesktop.org/Tango_Icon_Theme_Guidelines#Color_Palette)
+to draw all of its graphics. The palette is released to the Public Domain.
 
 ## Sound Effects
 
