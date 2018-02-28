@@ -25,12 +25,12 @@ to draw all of its graphics. The palette is released to the Public Domain.
 
 Sound Effects Artist - [Tobiasz 'unfa' Karoń](https://freesound.org/people/unfa/)
 
-* License: CC BY 3.0
+* License: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/legalcode)
 * brutalmaze/soundfx/heart.ogg ([original](https://freesound.org/s/217456))
 
 Sound Effects Artist - [HappyParakeet](https://freesound.org/people/HappyParakeet/)
 
-* License: CC0 1.0
+* License: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/legalcode)
 * brutalmaze/soundfx/lose.ogg ([original](https://freesound.org/s/398068))
 
 Sound Effects Artist - [jameswrowles](https://freesound.org/people/jameswrowles/)
