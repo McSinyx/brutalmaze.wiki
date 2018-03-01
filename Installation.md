@@ -29,7 +29,9 @@ to be in your environmental variable `$PATH`.
 
 If you want to tweak the game or contribute, clone the Github repository:
 
-    git clone https://github.com/McSinyx/brutalmaze.git
+    git clone --recursive-submodules https://github.com/McSinyx/brutalmaze.git
+
+This will also clone the `wiki` submodules containing, well, ehm, this Wiki.
 
 Then install it using `pip` with the `--editable` flag, like so:
 
