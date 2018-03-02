@@ -7,7 +7,7 @@ At the time of writing, this is the default configuration file:
 Screen width: 640
 Screen height: 480
 # OpenGL should be supported on all machines with hardware acceleration.
-OpenGL: no
+OpenGL: yes
 # FPS should not be greater than refresh rate.
 Maximum FPS: 60
 
@@ -31,6 +31,14 @@ Move up: Up
 Move down: Down
 Long-range attack: Mouse1
 Close-range attack: Mouse3
+
+[Server]
+# Enabling remote control will disable control via keyboard and mouse.
+Enable: no
+Host: localhost
+Port: 8089
+# Disable graphics and sound (only if socket server is enabled).
+Headless: no
 ```
 
 By default, Brutal Maze also then tries to read site (system-wide) and user
@@ -61,9 +69,7 @@ configuration.
 
 ```sh
 $ brutalmaze -h
-usage: brutalmaze [-h] [-v] [--write-config [PATH]] [-c PATH] [-s X Y]
-                  [--opengl] [--no-opengl] [-f FPS] [--mute] [--unmute]
-                  [--music-volume VOL]
+usage: brutalmaze [options]
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -78,8 +84,14 @@ optional arguments:
   -f FPS, --max-fps FPS
                         the desired maximum FPS
   --mute, -m            mute all sounds
-  --unmute              unmute
+  --unmute              unmute sound
   --music-volume VOL    between 0.0 and 1.0
+  --server              enable server
+  --no-server           disable server
+  --host HOST           host to bind server to
+  --port PORT           port for server to listen on
+  --head                run server with graphics and sound
+  --headless            run server without graphics or sound
 ```
 
 First, Brutal Mazes read the default settings, then it try to read site and
@@ -89,5 +101,5 @@ they are absent default values are used instead). We (actually there is no *we*
 here but I try to sound a bit more formal and well, less lonely) don't support
 control configuration via CLI because we think that is ugly.
 
-If `config` option is set, Brutal Maze parse it before command-line options.
-The later-read preferences will overide the previous ones.
+If `config` option is set, Brutal Maze parse it before other command-line
+options.  The later-read preferences will overide the previous ones.
