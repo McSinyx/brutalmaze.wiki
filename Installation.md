@@ -35,4 +35,4 @@ This will also clone the `wiki` submodules containing, well, ehm, this Wiki.
 
 Then install it using `pip` with the `--editable` flag, like so:
 
-    pip install ./brutalmaze -e
+    pip install -e ./brutalmaze
