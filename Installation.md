@@ -18,7 +18,7 @@ For convenience reasons, every release of Brutal Maze is uploaded to the Python
 Package Index. To either install or upgrade, open your terminal (on Windows:
 Command Prompt or PowerShell) and run:
 
-    pip install --upgrade brutalmaze
+    pip install brutalmaze --upgrade
 
 You might need to use `sudo` on Unix-like systems, or add the flag `--user` to
 the command to use [the user scheme](https://docs.python.org/2/install/index.html#alternate-installation-the-user-scheme).
@@ -29,10 +29,10 @@ to be in your environmental variable `$PATH`.
 
 If you want to tweak the game or contribute, clone the Github repository:
 
-    git clone --recursive-submodules https://github.com/McSinyx/brutalmaze.git
+    git clone https://github.com/McSinyx/brutalmaze.git --recursive
 
 This will also clone the `wiki` submodules containing, well, ehm, this Wiki.
 
 Then install it using `pip` with the `--editable` flag, like so:
 
-    pip install -e ./brutalmaze
+    pip install ./brutalmaze -e
