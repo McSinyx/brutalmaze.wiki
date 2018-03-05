@@ -96,10 +96,9 @@ optional arguments:
 
 First, Brutal Mazes read the default settings, then it try to read site and
 user config whose locations are shown above. These files are listed as fallback
-of the `config` option and their values are fallback for graphics options (if
-they are absent default values are used instead). We (actually there is no *we*
-here but I try to sound a bit more formal and well, less lonely) don't support
-control configuration via CLI because we think that is ugly.
+of the `--config` option and their contents are fallback for other options (if
+they are absent default values are used instead). We don't support control
+configuration via CLI because that is unarguably ugly.
 
-If `config` option is set, Brutal Maze parse it before other command-line
-options.  The later-read preferences will overide the previous ones.
+If `--config` option is set, Brutal Maze parse it before other command-line
+options. Later-read preferences will overide previous ones.

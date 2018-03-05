@@ -14,12 +14,13 @@ running there.
 
 [![AGPLv3](https://www.gnu.org/graphics/agplv3-155x51.png)](https://www.gnu.org/licenses/agpl.html)
 
-Other creative works keep their original licenses which are listed below.
+Other creative works retain their original licenses as listed below.
 
 ## Tango color palette
 
 Brutal Maze uses [Tango color palette](http://tango.freedesktop.org/Tango_Icon_Theme_Guidelines#Color_Palette)
-to draw all of its graphics. The palette is released to the Public Domain.
+by the Tango Desktop Project to draw all of its graphics. The palette is
+released to the Public Domain.
 
 ## Sound Effects
 
