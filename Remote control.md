@@ -98,6 +98,7 @@ lowercase letter or number `0`. Different shades of a same color indicating
 different HP of the characters.
 
 |     HP      |      5       |      4       |      3       |      2       |      1       |      0       |
+| ----------- | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
 | Butter      |              |              | ![a][fce94f] | ![b][edd400] | ![c][c4a000] | ![0][2e3436] |
 | Orange      |              |              | ![d][fcaf3e] | ![e][f57900] | ![f][ce5c00] | ![0][2e3436] |
 | Chocolate   |              |              | ![h][e9b96e] | ![i][c17d11] | ![j][8f5902] | ![0][2e3436] |
