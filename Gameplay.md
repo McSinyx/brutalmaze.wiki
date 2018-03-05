@@ -66,8 +66,10 @@ at least an one-third-second delay between two attacks of any character.
 
 While projectiles are often called *bullets* in the code and the documentation,
 they are more similiar to stones propeled by slingshots, as they don't fly very
-far (about 6 times the width of an enemy). Bullets fired by enemies can fly
-though walls but the ones shot by the hero cannot.
+far (about 6 times the width of an enemy). Those fired by enemies can fly
+though walls but the ones shot by the hero cannot. A bullet is counted as
+hitting the target when the distance between the center of the two object is
+less than the circumradius of a cell.
 
 ### Close-range attacks
 
@@ -79,4 +81,5 @@ must not be any greater than the sum of their circumradiuses. Do the
 calculations yourself, a square's side is a fifth of the walls', and covers the
 same area as a trigon.
 
-Specially, hero's closed-range attacks also block opponents' bullets.
+Specially, hero's closed-range attacks also block opponents' bullets. If this
+happens, the hero won't be able to attack in the next turn.

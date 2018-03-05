@@ -138,8 +138,9 @@ different HP of the characters.
 
 ### Flying bullets
 
-* **Color** indicating the potential damage of the bullet, encoded similarly to
-  characters', except hero's bullets only have 4 colors `vwx0`.
+* **Color** indicating the potential damage of the bullet (from 0.0 to 1.0),
+  encoded similarly to characters', except that Aluminium bullets only have 4
+  colors `v`, `w`, `x` and `0`.
 * **X-coordinate**, which will be in the range \[0, *nw* \* 100\], casted to an
   integer.
 * **Y-coordinate**, which will be in the range \[0, *nh* \* 100\], casted to an
@@ -167,7 +168,7 @@ insane, right? So instead, we decided to *slightly* encode it like this:
 | Direction | Left  |  Nil  | Right |
 | --------- | :---: | :---: | :---: |
 | Up        |   0   |   1   |   2   |
-| Null      |   3   |   4   |   5   |
+| Nil       |   3   |   4   |   5   |
 | Down      |   6   |   7   |   8   |
 
 ### Angle
