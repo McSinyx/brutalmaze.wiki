@@ -97,16 +97,43 @@ To shorten the data, each color (in the Tango palette) is encoded to a
 lowercase letter or number `0`. Different shades of a same color indicating
 different HP of the characters.
 
-|     HP      |                            5                            |                            4                            |                            3                            |                            2                            |                            1                            |                             0                             |
-| ----------- | ------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------- | --------------------------------------------------------- |
-| Butter      |                                                         |                                                         | ![](http://via.placeholder.com/64/fce94f/2e3436?text=a) | ![](http://via.placeholder.com/64/edd400/2e3436?text=b) | ![](http://via.placeholder.com/64/c4a000/eeeeec?text=c) | ![](http://via.placeholder.com/64/2e3436/eeeeec?text=%30) |
-| Orange      |                                                         |                                                         | ![](http://via.placeholder.com/64/fcaf3e/2e3436?text=d) | ![](http://via.placeholder.com/64/f57900/eeeeec?text=e) | ![](http://via.placeholder.com/64/ce5c00/eeeeec?text=f) | ![](http://via.placeholder.com/64/2e3436/eeeeec?text=%30) |
-| Chocolate   |                                                         |                                                         | ![](http://via.placeholder.com/64/e9b96e/2e3436?text=g) | ![](http://via.placeholder.com/64/c17d11/eeeeec?text=h) | ![](http://via.placeholder.com/64/8f5902/eeeeec?text=i) | ![](http://via.placeholder.com/64/2e3436/eeeeec?text=%30) |
-| Chameleon   |                                                         |                                                         | ![](http://via.placeholder.com/64/8ae234/2e3436?text=j) | ![](http://via.placeholder.com/64/73d216/2e3436?text=k) | ![](http://via.placeholder.com/64/4e9a06/eeeeec?text=l) | ![](http://via.placeholder.com/64/2e3436/eeeeec?text=%30) |
-| Sky Blue    |                                                         |                                                         | ![](http://via.placeholder.com/64/729fcf/2e3436?text=m) | ![](http://via.placeholder.com/64/3465a4/eeeeec?text=n) | ![](http://via.placeholder.com/64/204a87/eeeeec?text=o) | ![](http://via.placeholder.com/64/2e3436/eeeeec?text=%30) |
-| Plum        |                                                         |                                                         | ![](http://via.placeholder.com/64/ad7f8a/eeeeec?text=p) | ![](http://via.placeholder.com/64/75507b/eeeeec?text=q) | ![](http://via.placeholder.com/64/5c3566/eeeeec?text=r) | ![](http://via.placeholder.com/64/2e3436/eeeeec?text=%30) |
-| Scarlet Red |                                                         |                                                         | ![](http://via.placeholder.com/64/ef2929/eeeeec?text=s) | ![](http://via.placeholder.com/64/cc0000/eeeeec?text=t) | ![](http://via.placeholder.com/64/a40000/eeeeec?text=u) | ![](http://via.placeholder.com/64/2e3436/eeeeec?text=%30) |
-| Aluminium   | ![](http://via.placeholder.com/64/eeeeec/2e3436?text=v) | ![](http://via.placeholder.com/64/d3d7cf/2e3436?text=w) | ![](http://via.placeholder.com/64/babdb6/2e3436?text=x) | ![](http://via.placeholder.com/64/888a85/eeeeec?text=y) | ![](http://via.placeholder.com/64/555753/eeeeec?text=z) | ![](http://via.placeholder.com/64/2e3436/eeeeec?text=%30) |
+|     HP      |      5       |      4       |      3       |      2       |      1       |      0       |
+| Butter      |              |              | ![a][fce94f] | ![b][edd400] | ![c][c4a000] | ![0][2e3436] |
+| Orange      |              |              | ![d][fcaf3e] | ![e][f57900] | ![f][ce5c00] | ![0][2e3436] |
+| Chocolate   |              |              | ![h][e9b96e] | ![i][c17d11] | ![j][8f5902] | ![0][2e3436] |
+| Chameleon   |              |              | ![j][8ae234] | ![k][73d216] | ![l][4e9a06] | ![0][2e3436] |
+| Sky Blue    |              |              | ![m][729fcf] | ![n][3465a4] | ![o][204a87] | ![0][2e3436] |
+| Plum        |              |              | ![p][ad7f8a] | ![q][75507b] | ![r][5c3566] | ![0][2e3436] |
+| Scarlet Red |              |              | ![s][ef2929] | ![t][cc0000] | ![u][a40000] | ![0][2e3436] |
+| Aluminium   | ![v][eeeeec] | ![w][d3d7cf] | ![x][babdb6] | ![y][888a85] | ![z][555753] | ![0][2e3436] |
+
+[fce94f]: http://via.placeholder.com/64/fce94f/2e3436?text=a
+[edd400]: http://via.placeholder.com/64/edd400/2e3436?text=b
+[c4a000]: http://via.placeholder.com/64/c4a000/eeeeec?text=c
+[fcaf3e]: http://via.placeholder.com/64/fcaf3e/2e3436?text=d
+[f57900]: http://via.placeholder.com/64/f57900/eeeeec?text=e
+[ce5c00]: http://via.placeholder.com/64/ce5c00/eeeeec?text=f
+[e9b96e]: http://via.placeholder.com/64/e9b96e/2e3436?text=g
+[c17d11]: http://via.placeholder.com/64/c17d11/eeeeec?text=h
+[8f5902]: http://via.placeholder.com/64/8f5902/eeeeec?text=i
+[8ae234]: http://via.placeholder.com/64/8ae234/2e3436?text=j
+[73d216]: http://via.placeholder.com/64/73d216/2e3436?text=k
+[4e9a06]: http://via.placeholder.com/64/4e9a06/eeeeec?text=l
+[729fcf]: http://via.placeholder.com/64/729fcf/2e3436?text=m
+[3465a4]: http://via.placeholder.com/64/3465a4/eeeeec?text=n
+[204a87]: http://via.placeholder.com/64/204a87/eeeeec?text=o
+[ad7f8a]: http://via.placeholder.com/64/ad7f8a/eeeeec?text=p
+[75507b]: http://via.placeholder.com/64/75507b/eeeeec?text=q
+[5c3566]: http://via.placeholder.com/64/5c3566/eeeeec?text=r
+[ef2929]: http://via.placeholder.com/64/ef2929/eeeeec?text=s
+[cc0000]: http://via.placeholder.com/64/cc0000/eeeeec?text=t
+[a40000]: http://via.placeholder.com/64/a40000/eeeeec?text=u
+[eeeeec]: http://via.placeholder.com/64/eeeeec/2e3436?text=v
+[d3d7cf]: http://via.placeholder.com/64/d3d7cf/2e3436?text=w
+[babdb6]: http://via.placeholder.com/64/babdb6/2e3436?text=x
+[888a85]: http://via.placeholder.com/64/888a85/eeeeec?text=y
+[555753]: http://via.placeholder.com/64/555753/eeeeec?text=z
+[2e3436]: http://via.placeholder.com/64/2e3436/eeeeec?text=0%0a
 
 ### Flying bullets
 
