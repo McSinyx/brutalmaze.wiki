@@ -10,8 +10,8 @@ must must be strictly formated as explained below.
 ## Server output
 
 First, the game will export its data to a byte sequence (which in this case, is
-simply a ASCII string without null-termination) of the length *n*. Before
-sending the data to the client, the server would send the number *n* padded to
+simply a ASCII string without null-termination) of the length *l*. Before
+sending the data to the client, the server would send the number *l* padded to
 8 digits.
 
 Below is the meta structure of the data:
@@ -58,7 +58,7 @@ To avoid floating point number in later description of other objects, each
 *cell* represent by a number `0` or `1` will have the width (and height) of
 100, which means the top left corner of the top left cell will have the
 coordinates of (0, 0), and the bottom right vertex of the bottom right cell
-will have the coordinates of (*nw*\*100 - 1, *nh*\*100 - 1).
+will have the coordinates of (*nw*\*100, *nh*\*100).
 
 ### The hero
 
@@ -146,3 +146,52 @@ different HP of the characters.
   integer.
 * **Angle of the bullet's flying direction** in degrees, casted to a
   nonnegative integer (from 0 to 360).
+
+### Example
+
+## Client output format
+
+Every loop, the server receives no more than 8 characters in this format:
+`<Movement> <Angle> <Attack>`. Again, these values need to be specially
+encoded.
+
+### Movement
+
+This is the most awkward one. As we can all imagine, there are 9 different
+directions for the hero to move. If we represent them as two-dimensional
+vector, at least 3 characters will be needed to describe such a simple thing,
+e.g. `1 0` for m = (1, 0), and in the worst-case scenario m = (-1, -1), we will
+need to use 5: `-1 -1`. 40 bits used to carry a 4-bit piece of data, freaking
+insane, right? So instead, we decided to *slightly* encode it like this:
+
+| Direction | Left  |  Nil  | Right |
+| --------- | :---: | :---: | :---: |
+| Up        |   0   |   1   |   2   |
+| Null      |   3   |   4   |   5   |
+| Down      |   6   |   7   |   8   |
+
+### Angle
+
+Direction to point to hero to, might be useful to aim or to perform close-range
+attack manually. This value should also be converted to degrees and cast to a
+nonnegative integer.
+
+### Attack
+
+0. Do nothing
+1. Long-range attack
+2. Close-range attack
+
+Simple, huh? Though be aware that this won't have any effect if the hero cannot
+strike an attack yet (as described in section about
+[Server output](https://github.com/McSinyx/brutalmaze/wiki/Remote-control#the-hero)).
+
+## Pseudo-client
+
+1. Create INET, STREAMing socket *s*
+2. Connect *s* to the address `host:port` which the server is binded to
+3. Receive length *l* of data
+4. If *l* > 0, close *s* and quit
+5. Receive the data
+6. Process the data
+7. Send instruction for the hero to the server and go back to step 3
