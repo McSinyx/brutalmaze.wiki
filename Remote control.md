@@ -30,30 +30,6 @@ Visible part of the maze with the width *nw* and the height *nh* will be
 exported as a bit (`0` and `1`) map of *nh* lines and *nw* columns. For
 example, the bit map and the picture below show the same part of a maze:
 
-    000000000000000011111000000
-    000000000000000011111000000
-    000000000000000011111000000
-    100000111111111111111111111
-    100000111111111111111111111
-    100000111111111111111111111
-    100000111111111111111111111
-    100000111111111111111111111
-    100000000000000000000000001
-    100000000000000000000000001
-    100000000000000000000000001
-    100000000000000000000000001
-    100000000000000000000000001
-    100000111110000011111000001
-    100000111110000011111000001
-    100000111110000011111000001
-    100000111110000011111000001
-    100000111110000011111000001
-    100000111110000011111000001
-    100000111110000011111000001
-    100000111110000011111000001
-
-![Blank map exmple](pics/blank.png)
-
 To avoid floating point number in later description of other objects, each
 *cell* represent by a number `0` or `1` will have the width (and height) of
 100, which means the top left corner of the top left cell will have the
@@ -78,7 +54,7 @@ following order:
   *yes*.
 * **Flag showing if the hero can heal**, `0` for *no* and `1` for *yes*.
 
-![Unit circle](http://btk.tillnagel.com/tutorials/img/rotate/unitCircleDegrees.png)
+![Unit circle](pics/unitCircleDegrees.png)
 
 ### The enemies
 
@@ -138,6 +114,8 @@ different HP of the characters.
 
 ### Flying bullets
 
+Bullets also export 4 properties like enemies:
+
 * **Color** indicating the potential damage of the bullet (from 0.0 to 1.0),
   encoded similarly to characters', except that Aluminium bullets only have 4
   colors `v`, `w`, `x` and `0`.
@@ -149,6 +127,44 @@ different HP of the characters.
   nonnegative integer (from 0 to 360).
 
 ### Example
+
+![Screenshot](pics/screenshot.png)
+
+Above snapshot of the game is exported as:
+
+    19 9 3 998
+    0000000000000000000000011
+    0001111100000111111111111
+    0001111100000111111111111
+    0001111100000111111111111
+    0001111100000111111111111
+    0001111100000111111111111
+    0001111100000000000000000
+    0001111100000000000000000
+    0001111100000000000000000
+    0001111100000000000000000
+    0001111100000000000000000
+    0001111100000111110000011
+    0001111100000111110000011
+    0001111100000111110000001
+    0001111100000111100000011
+    0001111100000111110000011
+    0001111100000111110000000
+    0001111100000111110000000
+    0001111100000111110000000
+    v 1208 837 87 1 1
+    g 1878 1033 45
+    d 1778 1283 122
+    d 1678 1383 203
+    s 1478 693 45
+    g 1778 1083 18
+    s 1378 783 45
+    g 1778 983 104
+    g 1898 783 45
+    d 1778 883 45
+    f 1201 507 209
+    i 1275 605 194
+    h 1470 817 208
 
 ## Client output format
 
@@ -178,6 +194,8 @@ attack manually. This value should also be converted to degrees and cast to a
 nonnegative integer.
 
 ### Attack
+
+Attack acan be either of the three values:
 
 0. Do nothing
 1. Long-range attack
