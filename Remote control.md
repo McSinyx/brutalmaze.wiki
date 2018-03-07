@@ -12,7 +12,7 @@ must must be strictly formated as explained below.
 First, the game will export its data to a byte sequence (which in this case, is
 simply a ASCII string without null-termination) of the length *l*. Before
 sending the data to the client, the server would send the number *l* padded to
-8 digits.
+7 digits.
 
 Below is the meta structure of the data:
 
@@ -140,7 +140,7 @@ Above snapshot of the game is exported as:
 
 ## Client output format
 
-Every loop, the server receives no more than 8 characters in this format:
+Every loop, the server receives no more than 7 bytes in this format:
 `<Movement> <Angle> <Attack>`. Again, these values need to be specially
 encoded.
 
@@ -186,3 +186,7 @@ strike an attack yet (as described in above section about
 5. Receive the data
 6. Process the data
 7. Send instruction for the hero to the server and go back to step 3
+
+Your AI should try to not only reach the highest score possible, but also in
+the smallest amount of time. For convenience purpose, the server will log these
+values to stdout.
