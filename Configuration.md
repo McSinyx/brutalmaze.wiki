@@ -6,8 +6,6 @@ At the time of writing, this is the default configuration file:
 [Graphics]
 Screen width: 640
 Screen height: 480
-# OpenGL should be supported on all machines with hardware acceleration.
-OpenGL: yes
 # FPS should not be greater than refresh rate.
 Maximum FPS: 60
 
@@ -79,8 +77,6 @@ optional arguments:
   -c PATH, --config PATH
                         location of the configuration file
   -s X Y, --size X Y    the desired screen size
-  --opengl              enable OpenGL
-  --no-opengl           disable OpenGL
   -f FPS, --max-fps FPS
                         the desired maximum FPS
   --mute, -m            mute all sounds
