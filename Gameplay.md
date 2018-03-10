@@ -87,5 +87,5 @@ happens, the hero won't be able to attack in the next turn.
 ### Manual slashing
 
 As the hero always follow the mouse, he perform close-range attack while doing
-so. Unlike the automatic one, there isn't any delay between two manual attacks.
-If this also block bullet, the hero still lose a turn though.
+so. Unlike the automatic one, this attack cannot block bullets and there isn't
+any delay between two manual slashing.
