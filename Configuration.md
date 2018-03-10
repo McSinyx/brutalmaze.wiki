@@ -35,6 +35,8 @@ Close-range attack: Mouse3
 Enable: no
 Host: localhost
 Port: 8089
+# Timeout on blocking socket operations, in seconds.
+Timeout: 1.0
 # Disable graphics and sound (only if socket server is enabled).
 Headless: no
 ```
@@ -86,6 +88,8 @@ optional arguments:
   --no-server           disable server
   --host HOST           host to bind server to
   --port PORT           port for server to listen on
+  -t TIMEOUT, --timeout TIMEOUT
+                        socket operations timeout in seconds (fallback: 1.0)
   --head                run server with graphics and sound
   --headless            run server without graphics or sound
 ```
