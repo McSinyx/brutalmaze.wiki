@@ -1,7 +1,7 @@
 Welcome to the Brutal Maze wiki!
 
-* [Installation](Installation.md)
-* [Configuration](Configuration.md)
-* [Gameplay](Gameplay.md)
-* [Remote control](Remote control.md)
-* [Credits](Credits.md)
+* [Installation](https://github.com/McSinyx/brutalmaze/wiki/Installation)
+* [Configuration](https://github.com/McSinyx/brutalmaze/wiki/Configuration)
+* [Gameplay](https://github.com/McSinyx/brutalmaze/wiki/Gameplay)
+* [Remote control](https://github.com/McSinyx/brutalmaze/wiki/Remote-control)
+* [Credits](https://github.com/McSinyx/brutalmaze/wiki/Credits)
