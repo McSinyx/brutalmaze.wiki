@@ -89,7 +89,7 @@ optional arguments:
   --host HOST           host to bind server to
   --port PORT           port for server to listen on
   -t TIMEOUT, --timeout TIMEOUT
-                        socket operations timeout in seconds (fallback: 1.0)
+                        socket operations timeout in seconds
   --head                run server with graphics and sound
   --headless            run server without graphics or sound
 ```
