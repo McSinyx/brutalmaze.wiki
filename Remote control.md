@@ -190,3 +190,7 @@ strike an attack yet (as described in above section about
 Your AI should try to not only reach the highest score possible, but also in
 the smallest amount of time. For convenience purpose, the server will log these
 values to stdout.
+
+There are samples of client implementations in different languages in
+[client-templates](https://github.com/McSinyx/brutalmaze/tree/master/brutalmaze)
+directory (more are coming).
