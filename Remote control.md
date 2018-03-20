@@ -192,5 +192,5 @@ the smallest amount of time. For convenience purpose, the server will log these
 values to stdout.
 
 There are samples of client implementations in different languages in
-[client-templates](https://github.com/McSinyx/brutalmaze/tree/master/brutalmaze)
+[client-examples](https://github.com/McSinyx/brutalmaze/tree/master/client-examples)
 directory (more are coming).
