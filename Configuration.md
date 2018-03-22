@@ -101,4 +101,4 @@ they are absent default values are used instead). We don't support control
 configuration via CLI because that is unarguably ugly.
 
 If `--config` option is set, Brutal Maze parse it before other command-line
-options. Later-read preferences will overide previous ones.
+options. Later-read preferences will override previous ones.

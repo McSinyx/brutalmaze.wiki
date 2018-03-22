@@ -5,7 +5,7 @@ in each cycle of the loop, the server will send current details of each object
 (hero, walls, enemies and bullets), wait for the client to process the data and
 return instruction for the hero to follow. Since there is no EOT (End of
 Transfer) on a socket, messages sent and received between server and client
-must must be strictly formated as explained below.
+must must be strictly formatted as explained below.
 
 ## Server output
 
@@ -43,11 +43,11 @@ following order:
 
 * **Hero's color** indicating the current HP of the hero, as shown in in the
   later section.
-* **X-coordinate**, which will be in the range \[0, *nw* \* 100\], casted to an
+* **X-coordinate**, which will be in the range \[0, *nw* \* 100\], cast to an
   integer.
-* **Y-coordinate**, which will be in the range \[0, *nh* \* 100\], casted to an
+* **Y-coordinate**, which will be in the range \[0, *nh* \* 100\], cast to an
   integer. Note that the y-axis points up-side-down instead of pointing upward.
-* **Angle** of the direction the hero is pointing to in degrees, casted to a
+* **Angle** of the direction the hero is pointing to in degrees, cast to a
   nonnegative integer (from 0 to 360). Same note as above (the unit circle
   figure might help you understand this easier). 
 * **Flag showing if the hero can strike an attack**, `0` for *no* and `1` for
@@ -62,11 +62,11 @@ Each enemy exports these properties:
 
 * **Color** indicating the type and current HP of the enemy, as shown in the
   table below.
-* **X-coordinate**, which will be in the range \[0, *nw* \* 100\], casted to an
+* **X-coordinate**, which will be in the range \[0, *nw* \* 100\], cast to an
   integer.
-* **Y-coordinate**, which will be in the range \[0, *nh* \* 100\], casted to an
+* **Y-coordinate**, which will be in the range \[0, *nh* \* 100\], cast to an
   integer.
-* **Angle of the direction the hero is pointing to** in degrees, casted to a
+* **Angle of the direction the hero is pointing to** in degrees, cast to a
   nonnegative integer (from 0 to 360).
 
 To shorten the data, each color (in the Tango palette) is encoded to a
@@ -91,11 +91,11 @@ Bullets also export 4 properties like enemies:
 * **Color** indicating the type and potential damage of the bullet (from 0.0 to
   1.0), encoded similarly to characters', except that Aluminium bullets only
   have 4 colors `v`, `w`, `x` and `0`.
-* **X-coordinate**, which will be in the range \[0, *nw* \* 100\], casted to an
+* **X-coordinate**, which will be in the range \[0, *nw* \* 100\], cast to an
   integer.
-* **Y-coordinate**, which will be in the range \[0, *nh* \* 100\], casted to an
+* **Y-coordinate**, which will be in the range \[0, *nh* \* 100\], cast to an
   integer.
-* **Angle of the bullet's flying direction** in degrees, casted to a
+* **Angle of the bullet's flying direction** in degrees, cast to a
   nonnegative integer (from 0 to 360).
 
 ### Example
@@ -167,7 +167,7 @@ nonnegative integer.
 
 ### Attack
 
-Attack acan be either of the three values:
+Attack can be either of the three values:
 
 0. Do nothing
 1. Long-range attack
@@ -180,7 +180,7 @@ strike an attack yet (as described in above section about
 ## Pseudo-client
 
 1. Create INET, STREAMing socket *s*
-2. Connect *s* to the address `host:port` which the server is binded to
+2. Connect *s* to the address `host:port` which the server is bound to
 3. Receive length *l* of data
 4. If *l* > 0, close *s* and quit
 5. Receive the data

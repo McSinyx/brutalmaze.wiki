@@ -23,7 +23,7 @@ The hero is a regular [trigon](https://www.pygame.org/docs/ref/gfxdraw.html#pyga
 in Aluminium color (from the [Tango palette](http://tango.freedesktop.org/Tango_Icon_Theme_Guidelines#Color_Palette)).
 He's multitasking, which means he has the ability to attack and move (both
 horizontally and vertically) simultaneously. However, close- and long-range
-attacks can't be striked at the same time. When swinging his blade, our hero
+attacks can't be stricken at the same time. When swinging his blade, our hero
 may also avoid getting damages caused by enemies' bullets.
 
 Like heroes in other hack and slash games, the trigon can heal too, but irony,
@@ -54,7 +54,7 @@ able to prove its effectiveness to The Maze. In other words, the more a kind of
 enemy hit the hero, the more chance they *may* use their unique abilities.
 Lucky for you, squares are unitasking so they have to stop moving to perform
 attacks. This slows them down a bit, however the ones which fall off the
-display will get respawn elsewhere in The Maze.
+display will respawn elsewhere in The Maze.
 
 ## Attacks
 
@@ -65,7 +65,7 @@ at least an one-third-second delay between two attacks of any character.
 ### Long-range attacks
 
 While projectiles are often called *bullets* in the code and the documentation,
-they are more similiar to stones propeled by slingshots, as they don't fly very
+they are more similar to stones propelled by slingshots, as they don't fly very
 far (about 6 times the width of an enemy). Those fired by enemies can fly
 though walls but the ones shot by the hero cannot. A bullet is counted as
 hitting the target when the distance between the center of the two object is
