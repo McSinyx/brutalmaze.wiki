@@ -27,8 +27,7 @@ Below is the meta structure of the data:
 ### The maze
 
 Visible part of the maze with the width *nw* and the height *nh* will be
-exported as a bit (`0` and `1`) map of *nh* lines and *nw* columns. For
-example, the bit map and the picture below show the same part of a maze:
+exported as a bit (`0` and `1`) map of *nh* lines and *nw* columns.
 
 To avoid floating point number in later description of other objects, each
 *cell* represent by a number `0` or `1` will have the width (and height) of
