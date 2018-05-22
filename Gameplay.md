@@ -67,9 +67,9 @@ at least an one-third-second delay between two attacks of any character.
 While projectiles are often called *bullets* in the code and the documentation,
 they are more similar to stones propelled by slingshots, as they don't fly very
 far (about 6 times the width of an enemy). Those fired by enemies can fly
-though walls but the ones shot by the hero cannot. A bullet is counted as
-hitting the target when the distance between the center of the two object is
-less than the circumradius of a cell.
+though walls but the ones shot by the hero turn the grid into a new enemy.
+A bullet is counted as hitting the target when the distance between the center
+of the two object is less than the circumradius of a cell.
 
 ### Close-range attacks
 
