@@ -22,7 +22,7 @@ Brutal Maze uses [Tango color palette](http://tango.freedesktop.org/Tango_Icon_T
 by the Tango Desktop Project to draw all of its graphics. The palette is
 released to the Public Domain.
 
-## Sound Effects
+## Background Music and Sound Effects
 
 Sound Effects Artist - [Tobiasz 'unfa' Karoń](https://freesound.org/people/unfa/)
 
@@ -39,10 +39,15 @@ Sound Effects Artist - [jameswrowles](https://freesound.org/people/jameswrowles/
 * License: CC0 1.0
 * brutalmaze/soundfx/missed.ogg ([original](https://freesound.org/s/380641))
 
+Music Composer - [remaxim](http://opengameart.org/users/remaxim)
+
+* License: [CC-BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/legalcode)
+* brutalmaze/soundfx/music.ogg ([original](http://opengameart.org/content/safe-room-theme))
+
 Sound Effects Artist - [MrPork](https://freesound.org/people/MrPork/)
 
 * License: CC0 1.0
-* brutalmaze/soundfx/music.ogg ([original](https://freesound.org/s/257449))
+* brutalmaze/soundfx/noise.ogg ([original](https://freesound.org/s/257449))
 
 Sound Effects Artist - [suspensiondigital](https://freesound.org/people/suspensiondigital/)
 
