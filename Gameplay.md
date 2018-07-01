@@ -39,8 +39,8 @@ creation. When the hero comes across, they become awake and show their
 1. *Butter*: May strike critical hits.
 2. *Orange* (also known as *Agent Orange*): May prevent the hero from healing
    or blocking bullets. Poisoned hero will be drawn as a square.
-3. *Chocolate* (a.k.a. *Vanilla Wannabe*): This is a joke, Chocolate has no
-   special power. In fact, Chocolate is good for your health.
+3. *Chocolate* (a.k.a. *MDMA in Disguise*): May make the hero high and shoot
+   uncontrollably. Still, Chocolate is good for your health (and so is MDMA).
 4. *Chameleon*: become invisible, only shows itself when attacking or being
    attacked.
 5. *Sky Blue* (a.k.a. *Lightning Sky*): May immobilize the hero. If this happen
