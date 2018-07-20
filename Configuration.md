@@ -88,6 +88,8 @@ optional arguments:
   --mute, -m            mute all sounds
   --unmute              unmute sound
   --music-volume VOL    between 0.0 and 1.0
+  --space-music         use space music background
+  --default-music       use default music background
   --server              enable server
   --no-server           disable server
   --host HOST           host to bind server to
