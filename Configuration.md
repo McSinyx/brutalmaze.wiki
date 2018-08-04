@@ -11,9 +11,9 @@ Maximum FPS: 60
 
 [Sound]
 Muted: no
-# Volume must be between 0.0 and 1.0
+# Volume must be between 0.0 and 1.0.
 Music volume: 1.0
-# Use space music background, which sounds cold and creepy
+# Use space music background, which sounds cold and creepy.
 Space theme: no
 
 [Control]
@@ -33,6 +33,12 @@ Move down: s
 Auto move: Mouse3
 Long-range attack: Mouse1
 Close-range attack: Space
+
+[Record]
+# Directory to write record of game states, leave blank to disable.
+Directory:
+# Number of snapshots per second. This is preferably from 3 to 60.
+Frequency: 30
 
 [Server]
 # Enabling remote control will disable control via keyboard and mouse.
@@ -72,7 +78,7 @@ configuration.
 ## Command-line arguments
 
 ```sh
-$ brutalmaze -h
+$ brutalmaze --help
 usage: brutalmaze [options]
 
 optional arguments:
@@ -90,6 +96,8 @@ optional arguments:
   --music-volume VOL    between 0.0 and 1.0
   --space-music         use space music background
   --default-music       use default music background
+  --record-dir DIR      directory to write game records
+  --record-rate SPF     snapshots of game state per second
   --server              enable server
   --no-server           disable server
   --host HOST           host to bind server to
