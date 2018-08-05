@@ -26,14 +26,14 @@ Below is the meta structure of the data:
 
 ### The maze
 
-Visible part of the maze with the width *nw* and the height *nh* will be
-exported as a bit (`0` and `1`) map of *nh* lines and *nw* columns.
+Visible parts of the maze with the width *nw* and the height *nh* are exported
+as a byte map of *nh* lines and *nw* columns. Any character other than `0`
+represents a blocking *cell*, i.e. a wall.
 
 To avoid floating point number in later description of other objects, each
-*cell* represent by a number `0` or `1` will have the width (and height) of
-100, which means the top left corner of the top left cell will have the
-coordinates of (0, 0), and the bottom right vertex of the bottom right cell
-will have the coordinates of (*nw*\*100, *nh*\*100).
+cell has the width (and height) of 100, which means the top left corner of
+the top left cell has the coordinates of (0, 0) and the bottom right vertex of
+the bottom right cell has the coordinates of (*nw*\*100, *nh*\*100).
 
 ### The hero
 
@@ -99,43 +99,39 @@ Bullets also export 4 properties like enemies:
 
 ### Example
 
-![Screenshot](pics/screenshot.png)
+![Screenshot](https://raw.githubusercontent.com/McSinyx/brutalmaze/master/screenshot.png)
 
 Above snapshot of the game is exported as:
 
-    19 9 3 998
-    0000000000000000000000011
-    0001111100000111111111111
-    0001111100000111111111111
-    0001111100000111111111111
-    0001111100000111111111111
-    0001111100000111111111111
-    0001111100000000000000000
-    0001111100000000000000000
-    0001111100000000000000000
-    0001111100000000000000000
-    0001111100000000000000000
-    0001111100000111110000011
-    0001111100000111110000011
-    0001111100000111110000001
-    0001111100000111100000011
-    0001111100000111110000011
-    0001111100000111110000000
-    0001111100000111110000000
-    0001111100000111110000000
-    v 1208 837 87 1 1
-    g 1878 1033 45
-    d 1778 1283 122
-    d 1678 1383 203
-    s 1478 693 45
-    g 1778 1083 18
-    s 1378 783 45
-    g 1778 983 104
-    g 1898 783 45
-    d 1778 883 45
-    f 1201 507 209
-    i 1275 605 194
-    h 1470 817 208
+    19 5 3 180
+    00000000000000000vvvv0000
+    v0000000000000000vvvv0000
+    v0000000000000000vvvv0000
+    v0000000000000000vvvv0000
+    vvvvvvvvvvvvvvvvvvvvv0000
+    vvvvvvvvvvvvvvvvvvvvv000v
+    vvvvvvvvvvvvvvvvvvvvv000v
+    vvvvvvvvvvvvvvvvvvvv00000
+    0000000000000000000000000
+    0000000000000000000000000
+    0000000000000000000000000
+    v000000000000000000000000
+    v000000000000000000000000
+    v000000000000000000000000
+    v000vvvvvvv000vvv0vvv0000
+    v000vvvvvvv000vvvvvvv0000
+    v000vvvvvvv000vvvvvvv0000
+    v000vvvvvvv000vvvvvvv0000
+    v000000vvvv000000vvvv0000
+    v 1267 975 47 0 1
+    p 1817 1050 45
+    g 1550 1217 45
+    a 2250 1194 45
+    p 2050 1017 45
+    e 1850 950 358
+    x 2126 1189 361
+    e 1541 1020 167
+    v 1356 1075 49
 
 ## Client output format
 
