@@ -17,6 +17,8 @@ Music volume: 1.0
 Space theme: no
 
 [Control]
+# Touch-friendly control
+Touch: no
 # Input values should be either from Mouse1 to Mouse3 or a keyboard key
 # and they are case-insensitively read.
 # Aliases for special keys are listed here (without the K_ part):
@@ -29,10 +31,8 @@ Move left: a
 Move right: d
 Move up: w
 Move down: s
-# Move hero using mouse
-Auto move: Mouse3
 Long-range attack: Mouse1
-Close-range attack: Space
+Close-range attack: Mouse3
 
 [Record]
 # Directory to write record of game states, leave blank to disable.
@@ -96,6 +96,8 @@ optional arguments:
   --music-volume VOL    between 0.0 and 1.0
   --space-music         use space music background
   --default-music       use default music background
+  --touch               enable touch-friendly control
+  --no-touch            disable touch-friendly control
   --record-dir DIR      directory to write game records
   --record-rate SPF     snapshots of game state per second
   --server              enable server
