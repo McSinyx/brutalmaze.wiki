@@ -49,6 +49,6 @@ patches). Simply install Pygame from your distribution's repository and the
 package manager will resolve dependencies for you; or [compile the library from
 source](https://www.pygame.org/wiki/Compilation). Note that Brutal Maze is
 fully compatible with Pygame SDL2 port (not to be confused with
-[renpy/pygame\_sdl2](https://github.com/renpy/pygame_sdl2) which have
+[renpy/pygame\_sdl2](https://github.com/renpy/pygame_sdl2)) which have
 significantly improved performance, so if possible, try to compile Pygame with
 SDL2.
