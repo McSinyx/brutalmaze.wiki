@@ -5,12 +5,12 @@ an Unix-like operating system, you're likely to have Python installed on your
 computer. Otherwise, you can download it from [python.org](https://www.python.org/downloads/).
 
 This game also uses [appdirs](https://pypi.org/project/appdirs/) and
-[PyGame](https://pypi.org/project/Pygame/) libraries, which is recommended to
+[Pygame](https://pypi.org/project/Pygame/) libraries, which is recommended to
 be installed using `pip`. There is a detailed documentation about getting this
 package manager on [pypa.io](https://pip.pypa.io/en/latest/installing/).
 
 **Note:** When you follow either of the instruction below, `pip` will
-automatically install appdirs and PyGame as dependencies.
+automatically install appdirs and Pygame as dependencies.
 
 ## Install from PyPI
 
@@ -35,4 +35,20 @@ This will also clone the `wiki` submodules containing, well, ehm, this Wiki.
 
 Then install it using `pip` with the `--editable` flag, like so:
 
-    pip install -e ./brutalmaze
+    pip install --user -e ./brutalmaze
+
+If you want to link Brutal Maze to another versions of dependencies, you will
+need to install directly using `setup.py`, which additionally requires
+[setuptools](https://pypi.org/project/setuptools/):
+
+    python setup.py install --user
+
+This is especially useful when you needs to link the game to a better updated
+version of SDL (SDL 1.2 was deprecated in 2012 but it still receives downstream
+patches). Simply install Pygame from your distribution's repository and the
+package manager will resolve dependencies for you; or [compile the library from
+source](https://www.pygame.org/wiki/Compilation). Note that Brutal Maze is
+fully compatible with Pygame SDL2 port (not to be confused with
+[renpy/pygame\_sdl2](https://github.com/renpy/pygame_sdl2) which have
+significantly improved performance, so if possible, try to compile Pygame with
+SDL2.
